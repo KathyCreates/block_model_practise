@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(34, 34, 34);
+}
+
+.bg-img {
+  background-image: url('../images/marek-piwnicki-78oufSOElMk-unsplash.jpg');
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(150, 140, 187, 0.576);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.bg-overlay {
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(110, 101, 144, 0.576);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 30px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.menu a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #6a5acd;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s, transform 0.2s;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  background-color: #4b3ba9;
+  transform: translateY(-2px);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.block-example {
+  background-color: lightblue;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.inline-example {
+  background-color: pink;
+  padding: 5px;
+  margin-right: 10px;
+}
+
+.display-block {
+  display: block;
+  background-color: lightcoral;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.display-inline {
+  display: inline;
+  background-color: lightgreen;
+  padding: 5px;
+}
+
+.flex-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.flex-box {
+  background-color: lightskyblue;
+  width: 100px;
+  height: 50px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.box {
+  width: 150px;
+  height: 100px;
+  margin: 10px;
+  padding: 10px;
+  background-color: #add8e6;
+}
+
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+.clear {
+  clear: both;
+  background-color: #ccc;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.overflow-box {
+  width: 300px;
+  height: 100px;
+  border: 2px solid red;
+  overflow: auto;
+  padding: 10px;
+}
+
+.position-static {
+  position: static;
+}
+
+.position-relative {
+  position: relative;
+  top: 20px;
+  left: 20px;
+  background-color: lightyellow;
+}
+
+.position-absolute {
+  position: absolute;
+  top: 280px;
+  left: 200px;
+  background-color: lightcoral;
+}
+
+.position-fixed {
+  position: fixed;
+  top: 0px;
+  right: 0;
+  background-color: orange;
+}
+
+.position-sticky {
+  position: sticky;
+  top: 10px;
+  background-color: yellow;
+}
+
+.sticky-container {
+  height: 400px;
+  background-color: #f2f2f2;
+  margin-top: 150px;
+  padding: 20px;
+}
